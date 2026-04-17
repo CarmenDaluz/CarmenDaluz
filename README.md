@@ -3,8 +3,7 @@
 # Hi, I'm Carmen 👋
 
 Developing, learning and designing with code.
-Frontend developer · Visual thinker · Former audiovisual producer
-
+Fullstack developer · Visual thinker
 ---
 
 ### Stack
