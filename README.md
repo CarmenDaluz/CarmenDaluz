@@ -1,9 +1,8 @@
-
-
 # Hi, I'm Carmen 👋
 
 Developing, learning and designing with code.
-Fullstack developer · Visual thinker
+Frontend developer · Visual thinker 
+
 ---
 
 ### Stack
@@ -22,4 +21,6 @@ Building projects, learning every day, and looking for my first role as a junior
 ---
 
 > "Good design is good code — and vice versa."
-🌱 ···· 🖌️ ···· ⌨️
+
+---
+ 🌱 ···· 🖌️ ···· ⌨️
